@@ -6,10 +6,10 @@ const PORT = 3000;
 app.get("/test", (req, res) => {
   res.json({
     success: true,
-    message: "Test API working"
+    message: "Test API working",
   });
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server running on http://localhost:${PORT}`);
 });
